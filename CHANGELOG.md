@@ -7,6 +7,7 @@
 - Reusable cookies for reduce API server loading
 - Confirm fix photo access deny (clear cache require)
 - Filter (home) login site name 
+- Bugs fixed
 
 ## v0.0.3-18111102 (Beta)
 
