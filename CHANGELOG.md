@@ -1,6 +1,6 @@
 [join beta tester](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.0.4-18111103 (Beta)
+## v0.0.4-18111104
 
 - Show GPS location on status, enable click to open GoogleMap (require newest friendica API branch: develop)
 - Show status source if exists
