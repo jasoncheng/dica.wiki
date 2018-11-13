@@ -1,5 +1,14 @@
 [join beta tester](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.0.4-18111301 (Beta Program)
+
+- Bug fixed
+- Status Content enhance 
+  > Style QUOTE
+  > Style Recycling Status
+  > Style TAG
+
+
 ## v0.0.4-18111104
 
 - Show GPS location on status, enable click to open GoogleMap (require newest friendica API branch: develop)
