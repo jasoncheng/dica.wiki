@@ -1,4 +1,4 @@
-[join beta tester](https://play.google.com/apps/testing/cool.mixi.dica)
+[join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
 ## v0.0.4-18111301 (Beta Program)
 
