@@ -4,9 +4,10 @@
 
 - Bug fixed
 - Status Content enhance 
-  > Style QUOTE
-  > Style Recycling Status
-  > Style TAG
+
+1. * Style QUOTE
+1. * Style Recycling Status
+1. * Style TAG
 
 
 ## v0.0.4-18111104
