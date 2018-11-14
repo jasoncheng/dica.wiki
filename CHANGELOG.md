@@ -1,6 +1,16 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.0.4-18111301 (Beta Program)
+## v0.0.5-18111501 (Beta)
+
+- Retweet
+- Status Content enhance 
+  > Style QUOTE
+  > Style Recycling Status
+  > Style TAG
+  > Style Large font
+  > Style Website info
+
+## v0.0.4-18111301 (Beta)
 
 - Bug fixed
 - Status Content enhance 
