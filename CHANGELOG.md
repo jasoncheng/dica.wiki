@@ -4,11 +4,11 @@
 
 - Retweet
 - Status Content enhance 
-  > Style QUOTE
-  > Style Recycling Status
-  > Style TAG
-  > Style Large font
-  > Style Website info
+    - Style QUOTE
+    - Style Recycling Status
+    - Style TAG
+    - Style Large font
+    - Style Website info
 
 ## v0.0.4-18111301 (Beta)
 
