@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.0.6-18111801 (Beta)
+## v0.0.6-18111901 (Beta)
 
 - Feature: Support Diaspora* / Mastodon, and other who implement webFinger website
 - Feature: Click email will automatic dig user info, direct to use page, even data not exists on your network
