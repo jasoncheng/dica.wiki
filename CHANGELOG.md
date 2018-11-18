@@ -1,5 +1,14 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.0.6-18111801 (Beta)
+
+- Feature: Support Diaspora* / Mastodon, and other who implement webFinger website
+- Feature: Click email will automatic dig user info, direct to use page, even data not exists on your network
+- Feature: All user page, when local status is not collected(before version will show empty data), DiCa
+now would dig this user public feed
+- Feature: Able to retweet Off-Site network status
+- Enhance: after posted status failure / success will display toast.
+
 ## v0.0.5-18111501 (Beta)
 
 - Retweet
