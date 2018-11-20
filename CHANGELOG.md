@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v-0.0.7-18112001 (Beta)
+## v-0.0.7-18112001 
 
 - feature: status menu (delete status / open link)
 - feature: status page photo can show fullscreen, and enable zoomIn
