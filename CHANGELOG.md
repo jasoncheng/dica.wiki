@@ -1,6 +1,14 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.0.6-18111901 (Beta)
+## v-0.0.7-18112001 (Beta)
+
+- feature: status menu (delete status / open link)
+- feature: status page photo can show fullscreen, and enable zoomIn
+- fixed: media photo don't reuse cookie, will show access deny icon (please clear cache for let image show again)
+- fixed: photo not cached
+- fixed: same photo show twice, should be filter
+
+## v0.0.6-18111901
 
 - Feature: Support Diaspora* / Mastodon, and other who implement webFinger website
 - Feature: Click email will automatic dig user info, direct to use page, even data not exists on your network
