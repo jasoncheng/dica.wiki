@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v-0.0.8-18112101 
+## v-0.0.8-18112101 (Beta)
 
 - fixed: when delete status, hide wrong status index
 - fixed: post status w/ photo, GEO tag will forgot to upload
