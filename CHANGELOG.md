@@ -1,5 +1,12 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v-0.0.8-18112101 
+
+- fixed: when delete status, hide wrong status index
+- fixed: post status w/ photo, GEO tag will forgot to upload
+- improve: UI change for user page
+- improve: UI when address fetched, view will refresh
+
 ## v-0.0.7-18112001 
 
 - feature: status menu (delete status / open link)
