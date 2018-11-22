@@ -2,6 +2,13 @@
 
 ## v-0.0.8-18112101 (Beta)
 
+- fixed: tag location not work
+- fixed: user page delete status hidden wrong index status
+- optimal: add timeout or error message when stream fetch error
+- optimal: reduce bandwidth and server loading
+
+## v-0.0.8-18112101 (Beta)
+
 - fixed: when delete status, hide wrong status index
 - fixed: post status w/ photo, GEO tag will forgot to upload
 - improve: UI change for user page
