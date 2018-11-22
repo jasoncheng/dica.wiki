@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v-0.0.8-18112201 (Beta)
+## v-0.0.8-18112201 
 
 - fixed: tag location not work
 - fixed: user page delete status hidden wrong index status
