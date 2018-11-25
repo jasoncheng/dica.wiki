@@ -1,5 +1,12 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v-0.0.9-18112501 (Beta)
+
+- Feature: #nsfw function tag
+- Feature: share via DiCa
+- Locale: De enhancement
+- Locale: add Dutch
+
 ## v-0.0.8-18112201 
 
 - fixed: tag location not work
