@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v-0.0.9-18112501 (Beta)
+## v-0.0.9-18112501 (production release 11/26)
 
 - Feature: #nsfw function tag
 - Feature: share via DiCa
