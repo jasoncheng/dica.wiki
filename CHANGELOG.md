@@ -1,5 +1,12 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v-0.1.0-18112801 (Beta)
+
+- Read without interruption (remember last sinceID)
+- Keep image origin resolution
+- Separate upload media and post status process for prevent photo not shown
+- Post status for public but suddenly become private privilege
+
 ## v-0.0.9-18112501 (production release 11/26)
 
 - Feature: #nsfw function tag
