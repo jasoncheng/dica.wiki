@@ -13,7 +13,7 @@
 - Separate upload media and post status process for prevent photo not shown
 - Post status for public but suddenly become private privilege
 
-## v-0.0.9-18112501 (production release 11/26)
+## v-0.0.9-18112501 (production release)
 
 - Feature: #nsfw function tag
 - Feature: share via DiCa
