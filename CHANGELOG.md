@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.0-18113001 (Beta)
+## v0.1.0-18113001 (production release)
 
 - fixed: some website preview icon not display
 - fixed: some photo scale in wrong resolution
