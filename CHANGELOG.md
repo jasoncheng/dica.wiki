@@ -1,12 +1,16 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.0-18113001 (production release)
+## v0.1.1-18113001 (beta)
 
-- fixed: some website preview icon not display
-- fixed: some photo scale in wrong resolution
-- fixed: reduce some denied photo
+- Feature: sticker
 
-## v-0.1.0-18112801 (Beta)
+## v0.1.0-18113001 (production)
+
+- Fixed: some website preview icon not display
+- Fixed: some photo scale in wrong resolution
+- Fixed: reduce some denied photo
+
+## v-0.1.0-18112801 (beta)
 
 - Read without interruption (remember last sinceID)
 - Keep image origin resolution
