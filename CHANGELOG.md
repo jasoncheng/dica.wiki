@@ -1,5 +1,11 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.2-18120202 (beta)
+
+- Feature: Public Networks Timeline
+- Support: Android5.0+
+- Bug fixed
+
 ## v0.1.1-18120101 (production)
 
 - Feature: sticker
