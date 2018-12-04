@@ -4,7 +4,7 @@
 
 - Feature: mention ( internal / external network ) (extract timeline status user as cached user for later use)
 - System: Upgrade to AndroidX 
-- UI: redesign compose dialog ( expand width )
+- UI: redesign compose dialog ( expand width / align bottom )
 - Enhancement: speed up / smooth timeline loading (cache website meta)
 - Enhancement: skip duplicate image (proxy image)
 
