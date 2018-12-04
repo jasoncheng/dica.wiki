@@ -1,6 +1,14 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.2-18120202 (beta)
+## v0.1.3-18120401 (beta)
+
+- Feature: mention ( internal / external network ) (extract timeline status user as cached user for later use)
+- System: Upgrade to AndroidX 
+- UI: redesign compose dialog ( expand width )
+- Enhancement: speed up / smooth timeline loading (cache website meta)
+- Enhancement: skip duplicate image (proxy image)
+
+## v0.1.2-18120202 (production)
 
 - Feature: Public Networks Timeline
 - Support: Android5.0+
