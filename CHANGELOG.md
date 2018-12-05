@@ -1,11 +1,8 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.3-18120601 (beta)
+## v0.1.3-18120601 (production)
 
 - Enhancement: filter more duplicate image / content
-
-## v0.1.3-18120401 (beta)
-
 - Feature: mention ( internal / external network ) (extract timeline status user as cached user for later use)
 - System: Upgrade to AndroidX 
 - UI: redesign compose dialog ( expand width / align bottom )
