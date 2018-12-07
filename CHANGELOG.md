@@ -1,5 +1,12 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.4-18120702
+
+- Enhancement: reduce memory usage
+- Enhancement: quote style improvement
+- Enhancement: filter more duplicate content (most of all is RSS feed)
+- Enhancement: filter duplicate likes
+
 ## v0.1.3-18120601 (production)
 
 - Enhancement: filter more duplicate image / content
