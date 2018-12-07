@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.4-18120702
+## v0.1.4-18120702 (beta)
 
 - Enhancement: reduce memory usage
 - Enhancement: quote style improvement
