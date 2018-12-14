@@ -2,6 +2,12 @@
 
 ## v0.1.4-18121402 (beta)
 
+- Enhancement: notification click event
+- Enhancement: filter more duplicate content url
+- Enhancement: use App Bundle 
+
+## v0.1.4-18121402 (production)
+
 - Feature: Notification (15 min)
 
 ## v0.1.4-18120702 (beta)
