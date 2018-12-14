@@ -1,5 +1,9 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.4-18121402 (beta)
+
+- Feature: Notification (15 min)
+
 ## v0.1.4-18120702 (beta)
 
 - Enhancement: reduce memory usage
