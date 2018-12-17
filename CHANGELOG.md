@@ -1,5 +1,11 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.5-18121701
+
+- Enhancement: notification click event for intro (ex. user follow)
+- Enhancement: filter more duplicate content url
+- Enhancement: use App Bundle 
+
 ## v0.1.4-18121402 (beta)
 
 - Enhancement: notification click event
