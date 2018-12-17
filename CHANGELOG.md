@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.6-18121702
+## v0.1.6-18121702 (beta)
 
 - Enhancement: multiple photos upload support (maximum 3 photos)
 - Enhancement: Share to DiCa also support multiple photos
