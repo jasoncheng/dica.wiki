@@ -5,6 +5,7 @@
 - Enhancement: multiple photos upload support (maximum 3 photos)
 - Enhancement: Share to DiCa also support multiple photos
 - Enhancement: compose dialog UI more pretty :)
+- Compatible with old API version
 (require newest friendica develop branch)
 
 ## v0.1.5-18121701
