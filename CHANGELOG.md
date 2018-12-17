@@ -1,5 +1,12 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.6-18121702
+
+- Enhancement: multiple photos upload support (maximum 3 photos)
+- Enhancement: Share to DiCa also support multiple photos
+- Enhancement: compose dialog UI more pretty :)
+(require newest friendica develop branch)
+
 ## v0.1.5-18121701
 
 - Enhancement: notification and user introduce item clickable (ex. ex. user follow)
