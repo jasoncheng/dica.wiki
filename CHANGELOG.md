@@ -2,7 +2,7 @@
 
 ## v0.1.5-18121701
 
-- Enhancement: notification click event for user profile (ex. user follow)
+- Enhancement: notification and user introduce item clickable (ex. ex. user follow)
 - Enhancement: filter more duplicate content url
 - Enhancement: use App Bundle 
 
