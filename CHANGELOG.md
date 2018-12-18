@@ -3,7 +3,7 @@
 ## v0.1.6-18121802 (beta)
 
 - Better UI/UX - show posting progress and status
-- When publish status, even compose dialog close, still work.
+- When publish status, even compose dialog close, still work (no recommend to do so)
 - When not publish yet, dialog close; open compose dialog again, will keep last state which  you selected photos.
 - Change temp file directory from sdcard to app cache folder; and delete on exit
 
