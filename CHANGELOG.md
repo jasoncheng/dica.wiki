@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.6-18121802 (beta)
+## v0.1.6-18121805 (beta)
 
 - Better UI/UX - show posting progress and status
 - When publish status, even compose dialog close, still work (no recommend to do so)
