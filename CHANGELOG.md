@@ -1,5 +1,10 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.6-18122001 (beta)
+
+- Hashtag page
+- Hashtag linkable
+
 ## v0.1.6-18121805 (beta)
 
 - Better UI/UX - show posting progress and status
