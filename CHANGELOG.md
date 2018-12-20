@@ -9,7 +9,7 @@
 - Filter pod_feeder link
 - Better UI/UX for compose dialog and show posting progress
 - When publish status, even compose dialog close, still work (no recommend to do so)
-- when not publish yet, dialog close; open compose dialog again, will keep last state which you selected photos.
+- When not publish yet, dialog close; open compose dialog again, will keep last state which you selected photos.
 - Change temp file directory from sdcard to app cache folder; and delete on exit
 
 ## v0.1.6-18122001 (beta)
