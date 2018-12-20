@@ -1,5 +1,17 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.6-18122002
+
+- Feature: hashtag linkable
+- Feature: hashtag search page
+- Feature: login page can quick select Friendi.ca server list; new registration link ( create account API later)
+- Feature: multiple photos upload support (maximum 3 photos)
+- Filter pod_feeder link
+- Better UI/UX for compose dialog and show posting progress
+- When publish status, even compose dialog close, still work (no recommend to do so)
+- when not publish yet, dialog close; open compose dialog again, will keep last state which you selected photos.
+- Change temp file directory from sdcard to app cache folder; and delete on exit
+
 ## v0.1.6-18122001 (beta)
 
 - Hashtag page
