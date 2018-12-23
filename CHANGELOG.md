@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.7-18122201 (beta)
+## v0.1.7-18122301 (beta)
 
 - enhance: reload feed after post or comment
 - enhance: show number of comments
