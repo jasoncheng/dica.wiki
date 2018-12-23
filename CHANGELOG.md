@@ -1,9 +1,9 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.7-18122301 (beta)
+## v0.1.7-18122301 
 
-- enhance: reload feed after post or comment
-- enhance: show number of comments
+- enhance: reload feed after post or comment 
+- enhance: show number of comments (require newest friendica develop branch)
 - enhance: query timeout, refreshing gif should stop
 - enhance: ignore t.co, fetch website meta
 - enhance: tag (not click / search) TTL set to 1 day
