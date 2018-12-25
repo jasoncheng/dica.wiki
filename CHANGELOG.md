@@ -1,6 +1,6 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
-## v0.1.8-18122502 (beta)
+## v0.1.8-18122502
 
 - fixed: some device image from camera, rotation would wrong
 - fixed: sometime select photo, but back to compose window, photo not show
