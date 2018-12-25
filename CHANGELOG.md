@@ -1,5 +1,12 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.8-18122502 (beta)
+
+- fixed: some device image from camera, rotation would wrong
+- fixed: sometime select photo, but back to compose window, photo not show
+- fixed: picture are cropped when despite OK
+- remove words (unofficial client)
+
 ## v0.1.7-18122301 
 
 - enhance: reload feed after post or comment 
