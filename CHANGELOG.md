@@ -1,5 +1,11 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.9-18122601 (beta)
+
+- fixed: pick photo(s) share to DiCa orientation is wrong
+- fixed: pick photo(s) share to DiCa won't refresh timeline
+- enhance: status post with photos, photo now will set the right permission too
+
 ## v0.1.8-18122502
 
 - fixed: some device image from camera, rotation would wrong
