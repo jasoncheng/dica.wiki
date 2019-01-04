@@ -1,5 +1,9 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.1.9-19010401
+
+- fixed: public status with attach photo(s), will became backslash photo(s)
+
 ## v0.1.9-18122601 (beta)
 
 - fixed: pick photo(s) share to DiCa orientation is wrong
