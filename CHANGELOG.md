@@ -1,5 +1,11 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.2.0-19010701 (beta)
+
+- fixed: public status photo won't backslash anymore
+- enhance: status action bar keep in single line (German)
+- enhance: user profile introduce max show 8 lines (scrollable)
+
 ## v0.1.9-19010401
 
 - fixed: public status with attach photo(s), will became backslash photo(s)
