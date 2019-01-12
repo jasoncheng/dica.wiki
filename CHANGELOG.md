@@ -1,5 +1,13 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.2.1-19011201
+
+- fixed: URL got truncate
+- fixed: status text - url process
+- fixed: When using Scrambled Exif share photo to DiCa, will crash
+- enhance: UI - beautify compose dialog enhancement resolve
+- enhance: RETWEET shouldn't directly submit, should popup dialog for compose.
+
 ## v0.2.0-19010702
 
 - fixed: public status photo won't backslash anymore
