@@ -2,8 +2,9 @@
 
 ## v0.2.2-19011403 (Beta)
 
-- Feature: forum thread indent, clearly know someone is reply to who
-- Enhance: UI - private status (lock icon ) optimal
+- Feature: redesign status page; forum thread indent, more clearly know someone is reply to who 
+- Feature: comments collapse/expand 
+- UI: private status (lock icon ) optimal
 - Enhance: enable debuggable mode
 - Locale: dutch translation update
 - Bug fixed
