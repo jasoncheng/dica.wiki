@@ -1,5 +1,13 @@
 [join beta program](https://play.google.com/apps/testing/cool.mixi.dica)
 
+## v0.2.2-19011403 (Beta)
+
+- Feature: forum thread indent, clearly know someone is reply to who
+- Enhance: UI - private status (lock icon ) optimal
+- Enhance: enable debuggable mode
+- Locale: dutch translation update
+- Bug fixed
+
 ## v0.2.1-19011201
 
 - fixed: URL got truncate
