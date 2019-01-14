@@ -2,7 +2,8 @@
 
 ## v0.2.2-19011403 (Beta)
 
-- Feature: redesign status page; forum thread indent, more clearly know someone is reply to who 
+- Feature: comments list, implement forum thread indent, more clearly know someone is reply to who 
+- Feature: more clearly and simple status page UI
 - Feature: comments collapse/expand 
 - UI: private status (lock icon ) optimal
 - Enhance: enable debuggable mode
